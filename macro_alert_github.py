@@ -14,7 +14,7 @@ from google import genai
 # CONFIG
 # ============================================================
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-NTFY_TOPIC = "gordo_macro_alpha_8842"
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 SEEN_FILE = "seen_announcements.json"
 STATE_FILE = "macro_alert_state.json"
 MAX_SEEN_ITEMS = 3000
