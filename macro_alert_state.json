@@ -6,6 +6,12 @@
         "direction": "BUY",
         "ts": 1798373810.242473,
         "headline": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026"
+      },
+      {
+        "event_type": "CORPORATE_TREASURY_BUY",
+        "direction": "BUY",
+        "ts": 1798467957.6004689,
+        "headline": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock"
       }
     ]
   }
