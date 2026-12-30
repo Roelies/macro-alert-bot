@@ -14,5 +14,15 @@
         "headline": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock"
       }
     ]
+  },
+  "ETH": {
+    "recent_alerts": [
+      {
+        "event_type": "STABLECOIN_REGULATION_APPROVAL",
+        "direction": "BUY",
+        "ts": 1798652607.4208539,
+        "headline": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout"
+      }
+    ]
   }
 }
